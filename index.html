@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wind Slice</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: serif;
+}
+
+.wrapper {
+  position: relative;
+  font-size: 160px;
+  letter-spacing: 0.2em;
+  color: white;
+  line-height: 1;
+}
+
+/* Each horizontal slice */
+.slice {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 8px;          /* fixed slice height */
+  overflow: hidden;
+}
+
+/* Inner text shifted up so slices align */
+.slice span {
+  display: block;
+}
+
+/* Wind animation */
+.slice span {
+  transform: translateX(-200px);
+  animation: windIn 1.2s ease forwards;
+}
+
+@keyframes windIn {
+  to { transform: translateX(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+  <!-- 20 manual slices -->
+  <div class="slice" style="top:0px;"><span>WIND</span></div>
+  <div class="slice" style="top:8px;"><span>WIND</span></div>
+  <div class="slice" style="top:16px;"><span>WIND</span></div>
+  <div class="slice" style="top:24px;"><span>WIND</span></div>
+  <div class="slice" style="top:32px;"><span>WIND</span></div>
+  <div class="slice" style="top:40px;"><span>WIND</span></div>
+  <div class="slice" style="top:48px;"><span>WIND</span></div>
+  <div class="slice" style="top:56px;"><span>WIND</span></div>
+  <div class="slice" style="top:64px;"><span>WIND</span></div>
+  <div class="slice" style="top:72px;"><span>WIND</span></div>
+  <div class="slice" style="top:80px;"><span>WIND</span></div>
+  <div class="slice" style="top:88px;"><span>WIND</span></div>
+  <div class="slice" style="top:96px;"><span>WIND</span></div>
+  <div class="slice" style="top:104px;"><span>WIND</span></div>
+  <div class="slice" style="top:112px;"><span>WIND</span></div>
+  <div class="slice" style="top:120px;"><span>WIND</span></div>
+  <div class="slice" style="top:128px;"><span>WIND</span></div>
+  <div class="slice" style="top:136px;"><span>WIND</span></div>
+  <div class="slice" style="top:144px;"><span>WIND</span></div>
+  <div class="slice" style="top:152px;"><span>WIND</span></div>
+</div>
+
+</body>
+</html>
